@@ -1,0 +1,14 @@
+index.html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Audio Loop App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body style="font-family:sans-serif;padding:20px">
+  <h2>Audio Loop Web App</h2>
+  <p>Jika kamu melihat teks ini, berarti BERHASIL.</p>
+</body>
+</html>
+add index.html
